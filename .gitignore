@@ -1,0 +1,23 @@
+.godot/
+build/
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# Local credentials and tooling
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.pfx
+*.key
+export_credentials.cfg
+.vscode/sftp.json
+__pycache__/
+*.pyc
+node_modules/
+
+# Local production notes
+docs/concepts/opening/

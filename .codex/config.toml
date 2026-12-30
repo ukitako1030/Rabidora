@@ -1,0 +1,3 @@
+[mcp_servers.rabidora]
+command = "node"
+args = ["tools/mcp/server.mjs"]

@@ -1,0 +1,56 @@
+name: 不具合の報告
+description: 進めなくなった、表示がおかしい、起動しないなど
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        報告ありがとうございます。**API キー、個人情報、会話の内容は書かないでください。** 画面写真に映っていないかも確かめてください。
+  - type: input
+    id: version
+    attributes:
+      label: ゲームのバージョン
+      description: 「遊び方.txt」の2行目にあります。
+      placeholder: v1.15.0
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Windows のバージョン
+      placeholder: Windows 11 25H2
+    validations:
+      required: true
+  - type: input
+    id: stage
+    attributes:
+      label: 場所
+      description: ステージ名か画面の名前
+      placeholder: 物語 07 離れても届く
+  - type: dropdown
+    id: mode
+    attributes:
+      label: 遊び方
+      options:
+        - ルナで遊ぶ
+        - アテナで遊ぶ
+        - ふたりで遊ぶ
+        - 観戦する
+        - 関係ない・分からない
+  - type: textarea
+    id: what
+    attributes:
+      label: 起きたことと、直前の操作
+      description: 毎回起きるか、一度だけかも書いてください。画面写真や短い動画を貼れます。
+    validations:
+      required: true
+  - type: dropdown
+    id: ai
+    attributes:
+      label: AI の接続
+      options:
+        - 使っていない（標準の相棒）
+        - Ollama
+        - OpenRouter
+        - Gemini
+        - MCP（Codex・Claude Code）

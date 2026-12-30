@@ -1,0 +1,68 @@
+<!doctype html><html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ラビドラ｜動体認識テスト</title>
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}body{font:16px/1.45 var(--font-sans,system-ui);color:var(--foreground,#e4eff5);margin:0 auto;max-width:720px}
+header,nav,footer{display:flex;align-items:center;gap:9px;justify-content:space-between}header{font-weight:bold}small{font-size:13px;color:var(--muted-foreground,#abc3d4)}
+h3{margin:10px 0;font-size:19px}button{border:1px solid var(--border,#335564);font:inherit;font-weight:600;color:var(--foreground,#eaf3f5);background:var(--secondary,#182d3a);border-radius:9px;min-height:42px;cursor:pointer;padding:6px 10px}
+button:hover{border-color:#27ac99}button:disabled{opacity:.45;cursor:default}button.active,#play{background:#60e4c7;color:#071e25;border-color:transparent}
+section{position:relative;border-radius:12px;overflow:hidden;background:#101f2a}canvas{width:100%;display:block;aspect-ratio:16/9}
+#mask{position:absolute;inset:0;background:#102333;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;text-align:center;color:#e7f3f8;padding:8px}#mask small{color:#b6cfdc}#mask[hidden]{display:none}
+#choices{display:flex;gap:6px;margin:12px 0}#choices button{flex:1;padding:8px 1px;font-size:15px}
+footer{margin:12px 0 6px;flex-wrap:wrap}#bar{display:flex;gap:4px;margin:8px 0}#bar span{flex:1;height:4px;border-radius:5px;background:#61768966}#bar .done{background:#31baa8}#bar .here{background:#f0b84c}
+output{font-family:monospace;font-size:18px;letter-spacing:2px}#play{min-width:126px}#next{min-width:94px}
+@media(max-width:450px){#choices button{font-size:13px}h3{font-size:16px}small{font-size:12px}}
+</style></head>
+<body><header><span id="title"></span><span id="num"></span></header><div id="bar"></div>
+<h3 id="question"></h3>
+<section><canvas width="576" height="324"></canvas><div id="mask"><strong id="ready"></strong><small>動く縞や点が苦手な場合は再生を控えてください。</small></div></section>
+<div id="choices"></div>
+<nav><button id="prev">前へ</button><button id="play">▶ 再生</button><button id="next">次へ</button></nav>
+<footer><small>あなたの回答</small><output id="code"></output></footer>
+<small id="note"></small>
+<script>
+/*RENDER*/
+const questions=/*TRIALS*/;
+const el=id=>document.getElementById(id),ctx=document.querySelector("canvas").getContext("2d"),pixels=ctx.createImageData(576,324);
+let i=0,raf=0,render,answers=Array(8).fill("–"),seen=new Set();
+function stop(){
+ cancelAnimationFrame(raf);raf=0;el('play').textContent=seen.has(i)?'▶ もう一度':'▶ 再生';
+}
+function draw(k){
+ const b=render(k),p=pixels.data;
+ for(let j=0,t=0;j<b.length;j++,t+=4){p[t]=p[t+1]=p[t+2]=b[j];p[t+3]=255}
+ ctx.putImageData(pixels,0,0);
+}
+function update(){
+ el('code').textContent=answers.slice(0,4).join('')+' / '+answers.slice(4).join('');
+ el('bar').innerHTML=answers.map((x,j)=>'<span class="'+(j===i?'here':x==='–'?'':'done')+'"></span>').join('');
+ el('next').disabled=answers[i]==='–'||i===7;
+ el('next').textContent=i===7?'最終問':'次へ →';
+ el('note').textContent=answers.includes('–')?'再生後に選択してください。迷ったら「？」でもOK。':'終了！ 上の回答をチャットで送ってください。';
+ [...el('choices').children].forEach(b=>{b.disabled=!seen.has(i);b.classList.toggle('active',b.dataset.v===answers[i]);b.setAttribute('aria-pressed',b.dataset.v===answers[i])});
+}
+function show(n){
+ stop();i=n;stop();render=renderer(questions[i]);let bars=i<4;
+ el('prev').disabled=i===0;el('mask').hidden=false;
+ el('ready').textContent='再生ボタンで 2 秒間表示します';
+ el('title').textContent=bars?'01　縦縞の流れ':'02　動く隠し絵';
+ el('num').textContent='第 '+(i+1)+' 問  /  8';
+ el('question').textContent=bars?'縦縞が流れる向きは？':'背景と逆向きに動く点の集まりは何の形？';
+ el('choices').replaceChildren();
+ (bars?['左','右','？']:['丸','三角','星','ハート','？']).forEach((v,j)=>{
+ const b=document.createElement('button'),key=v==='？'?'？':'ABCD'[j];b.dataset.v=key;b.textContent=key==='？'?key:key+' '+v;
+ b.onclick=()=>{stop();answers[i]=key;update()};el('choices').append(b)
+ });update()
+}
+el('prev').onclick=()=>show(i-1);el('next').onclick=()=>show(i+1);
+el('play').onclick=()=>{
+ if(raf){stop();return}
+ seen.add(i);update();el('mask').hidden=true;el('play').textContent='■ 停止';
+ let start,last=-1;
+ function tick(t){
+ start??=t;const k=Math.floor((t-start)*0.06);
+ if(k>=120){stop();return}
+ if(last!==k)draw(k);last=k;raf=requestAnimationFrame(tick)
+ }raf=requestAnimationFrame(tick)
+};
+show(0)
+</script></body></html>

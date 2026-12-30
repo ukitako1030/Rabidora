@@ -1,0 +1,38 @@
+# ラビドラ ｜ STAGE 08「電力不足」
+
+電力を橋とリフトのどちらに送るか、二人が相談する場面。ルナが送電を保ち、アテナが切り替え端末へ向かう。どちらも内蔵の画像生成ツール（image_gen）によるコンセプト画。
+
+## 1. 二人の表情と会話を見せる構図
+
+[寄りの画面](stage-08-close.png)
+
+参照した立ち絵は ProjectPandora の `02_ホームページ/site/public/assets/characters/` にある `luna-hero-v5.png`（1枚目）と `athena-hero-v3.png`（2枚目）。
+
+```text
+Use case: ui-mockup. A polished single 16:9 landscape in-game screenshot for the original Japanese co-op action puzzle game Labyrinth of Pandora. Adapt the two supplied character drawings into tiny expressive, two-head-tall chibi pixel art sprites in this original wide platforming level. Reference 1 is Luna, reference 2 is Athena. Preserve their signature features and change poses to fit the gameplay. No pasted-in illustrations.
+Camera: Entire level in a single wide, edge-to-edge 16:9 frame. Perfectly orthographic side-on 2D side view, flat horizontal platform tops. Crisp, lovingly handcrafted Japanese indie pixel art. Coherent, clearly visible square pixels on a 480×270 logical grid, sharp integer scaling, stepped contours, chunky clusters of cel-shaded pixels. Commercial quality game art, atmospheric, whimsical and striking. Readable at a glance. NOT a poster.
+Scene: deep within ATLAS's colossal electrical plant. Cyberpunk meets steampunk. Dark midnight navy, deep petrol teal, warm weathered copper, bright aqua and sparing neon pink. A spectacular focal point suspended from the ceiling in the upper central background: one huge circular mechanical CRT eye built into thick aged brass and worn enamel housing. Its dark screen shows a golden-yellow, half-lidded U-shaped LED iris and a dark pupil looking down at the players with a slightly unimpressed expression. A small “ATLAS” plate below it. The monitor is about one sixth of the screen width, embedded in the machinery. Frame the sides with large curved copper pipe elbows, valves, gauges, a few hot glowing vacuum tubes, drooping black cables, turquoise coolant tanks, pixel steam. Impressive depth, layers of silhouetted distant machinery receding into luminous teal shafts of light, a few dust motes. Dark calm negative space behind the two characters, rich detail towards the edges. No cogwheels or gears.
+Action and layout from left to right:
+1. Solid starting ledge at 72% screen height, spanning the left 27% of the picture. LUNA stands near its edge facing right, reaching out to energize a waist-high bronze power socket marked with a bright yellow lightning bolt. Small electric arc from her fingers. Black short bob with bright yellow tips, a gold X hairpin, a black bow with tiny patchwork crescent charm, amber eyes, signature black hooded outfit trimmed in gold, short skirt, chunky boots.
+2. This socket powers a long EXTENDED YELLOW bridge over a deep chasm, from x=27% to x=58% at the exact same height. Bright yellow lit chevrons across the front of the articulated bridge segments, glowing yellow circuit running into it, tiny falling sparks beneath it.
+3. ATHENA is mid-run to the right on the far half of that bridge. Her long pearl-white hair with pink tips and a side braid flows back. Pink eyes, white tech jacket, dark pleated skirt striped in neon pink, white boots, tiny white and pink button-eyed owl charm hanging from her waist. Exactly two sprites, Luna and Athena, both same scale, each 11-12% of the screen height, big expressive heads and tiny bodies with a clean silhouette. A single small ivory pixel speech bubble above Athena with tail pointing at her reads exactly “まだ切らないで！” in legible dark Japanese type.
+4. At the far end of the bridge is a solid low island bearing a cyan holographic routing terminal. Beside it a separate powered-down elevator platform at the BOTTOM of two tall vertical rails, with up-chevron icons. The lift can rise to a much HIGHER right exit landing at 40% screen height. A large closed mechanical double door on this high right ledge, a glowing pink diamond lock and exit arrow, cyan light around its threshold. The stepped silhouette, switch, bridge, lift and exit must all be distinct and visually self-explanatory. Chunky dark metal platforms, rivets, thin glowing cyan circuit board edges. Keep the abyss empty between supports.
+Minimal elegant pixel HUD at upper left: a compact yellow stage number tag with “STAGE 08” and ivory Japanese title “電力不足” beside it. Tiny pause symbol far upper right. No other writing except ATLAS and the speech bubble. No character portraits, logos, health meters, instructions, borders, overlays, captions or watermark. No smooth painting, no 3D, no isometric perspective. Full bleed.
+```
+
+## 2. ステージ全体を見せる構図
+
+[全景の画面](stage-08-wide.png)
+
+寄りの画面を参照し、カメラを引いたプレイ画面を生成。
+
+```text
+Use case: ui-mockup. Edit the provided original Japanese game screen to create a SECOND in-game camera distance for the same STAGE 08. One 16:9 wide landscape full-bleed screenshot, no mockup frame. Aim for a genuine single-screen 2D cooperative puzzle platformer where the whole puzzle can be studied at once.
+
+The essential change is to ZOOM THE WORLD OUT to 55% of its current scale relative to the screen. The original two chibi characters are currently one fifth of the picture height. Shrink BOTH of them by about HALF, to just one tenth of the screen height, like 32 px high sprites on a 320 px high level. Keep their adorable proportions and exactly the same distinctive hair colors, faces, outfits, moon charm on the black bob, and owl charm on the white-haired runner. Redraw the whole level at a much wider field of view. Still exactly two characters. Keep the original HUD at its readable screen size in the corners. Same exact Japanese, crisp pixel letters “STAGE 08” and “電力不足” top left, pause icon top right, and one compact ivory balloon “まだ切らないで！” pointing to running Athena.
+
+Use the extra visible space for actual level geometry. Keep the same action and order. Introduce breathing room between mechanisms, better horizontal and vertical travel distances, a stepped asymmetric layout. The central power bridge is substantially longer relative to the heroes and clearly floats above a very deep turquoise-lit chasm. Luna and her bolt socket stand on a broad lower left ledge, channelling power to the yellow bridge. Athena runs rightward near its far end. On the far middle island is the cyan route switch. The unpowered striped elevator sits at the lower stop to its right, with uninterrupted vertical rails leading up to the HIGH right-hand exit ledge and pink diamond door. Accentuate the vertical gap between levels. A few extra clearly walkable steps down to the elevator and a little two-tier entry platform on the left. Build light-blue circuit traces directly into the surface edges of dark platform tiles. Only the bridge and the power feeding into it glow lemon yellow. Everything must read instantly.
+
+Preserve the graphical language, color design and craftsmanship of the original. Precise square pixel clusters throughout, crisp stepped silhouettes, hand-placed pixel-art texture. Give the cavernous background a majestic sense of depth and height. Keep the same personality-filled half-lidded golden single eye on the central ATLAS ceiling monitor, a little smaller so we can see all of its round brass housing, pipes and cables high overhead. Reveal additional vast receding dark navy power station structures bathed in atmospheric turquoise backlight, a few thin hanging wires, sparing pink neon accents, copper pipe bends, glass coolant columns, pressure gauges and soft puffs of pixel steam. The brightest and most legible layer is the gameplay plane. Quiet negative space behind the two tiny characters. No cogwheels. No additional UI, labels, writing, extra avatars, weapons, framing, schematic or split screen.
+```
+

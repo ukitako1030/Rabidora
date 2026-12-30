@@ -1,0 +1,197 @@
+{
+  "title": {
+    "source": "title",
+    "samples": [
+      535903,
+      2078926,
+      21168
+    ],
+    "lufs": -16.5,
+    "prompt": "Radiant Japanese retro-future adventure game title theme with a catchy glass bell lead melody answered by expressive analog synths, arpeggiated chiptune sparkles, warm electric bass and a crisp midtempo synthwave beat, mischievous and hopeful, polished stereo mix.",
+    "bpm": 112,
+    "seed": 128016,
+    "seconds": 90
+  },
+  "stage_a": {
+    "source": "stage_a",
+    "samples": [
+      769633,
+      2209521,
+      21168
+    ],
+    "lufs": -16.5,
+    "prompt": "Playful Japanese pixel platform game soundtrack, bouncy mallet synth melody trading with electric piano, nimble plucked synth bass, ticking hi hats and crisp electronic breakbeat underneath, quirky mechanical steampunk workshop, sunny and curious, polished electro funk groove.",
+    "bpm": 116,
+    "seed": 128035,
+    "seconds": 90
+  },
+  "balance": {
+    "source": "b2",
+    "samples": [
+      888262,
+      2015999,
+      21168
+    ],
+    "lufs": -17.8,
+    "prompt": "Glowing retro futuristic puzzle platformer soundtrack, catchy music box melody over shimmering synthesized arpeggios, mellow vintage electric piano chords, rubbery syncopated bass, gently driving electronic dance drums, curious warm nighttime atmosphere, polished stereo.",
+    "bpm": 105,
+    "seed": 782716,
+    "seconds": 90
+  },
+  "stage_b": {
+    "source": "stage_b",
+    "samples": [
+      979990,
+      2440363,
+      21168
+    ],
+    "lufs": -16.5,
+    "prompt": "Mysterious cyberpunk puzzle game underscore, sparkling electric piano motifs and soft resonant synth plucks, airy analog pads, filtered arpeggios, rubbery bass, subtle machine clicks and a restrained syncopated trip hop beat, mysterious glowing circuitry, spacious clean mix.",
+    "bpm": 103,
+    "seed": 128054,
+    "seconds": 90
+  },
+  "stage_c": {
+    "source": "stage_c",
+    "samples": [
+      518704,
+      2048473,
+      21168
+    ],
+    "lufs": -17.8,
+    "prompt": "Energetic retro arcade game instrumental, melodic chiptune pluck lead answered by lush synth chords, funky octave bass, driving punchy synthwave drums with crisp claps, cool rushing neon electricity and a sense of clockwork adventure, polished and playful.",
+    "bpm": 124,
+    "seed": 128073,
+    "seconds": 90
+  },
+  "moon": {
+    "source": "moon",
+    "samples": [
+      872827,
+      2228212,
+      21168
+    ],
+    "lufs": -16.5,
+    "prompt": "Quirky and mischievous stealth puzzle game soundtrack, lively pizzicato strings, celesta and bright plinky mallets trading a playful catchy melody with jazzy clarinet and tiny chiptune blips, bouncy upright bass and clockwork percussion, sneaky fun adventure.",
+    "bpm": 114,
+    "seed": 782862,
+    "seconds": 90
+  },
+  "flight": {
+    "source": "flight",
+    "samples": [
+      137239,
+      2312468,
+      21168
+    ],
+    "lufs": -16.5,
+    "prompt": "Uplifting sky flight level Japanese platformer video game music, catchy lyrical flute melody with cascading celesta notes over rhythmic electric piano, bright synth chords, smooth fretless bass and crisp breakbeat drums, sparkling and adventurous.",
+    "bpm": 119,
+    "seed": 782935,
+    "seconds": 90
+  },
+  "signal_line": {
+    "source": "title2",
+    "samples": [
+      647917,
+      2070792,
+      21168
+    ],
+    "lufs": -16.5,
+    "prompt": "Catchy bright synth-pop video game opening theme, heroic dreamy lead synth melody soaring over glass bells, chiming electric guitar, shimmering synth pads and bouncy syncopated bass, crisp snare and punchy electronic drums, upbeat adventure, rich stereo production.",
+    "bpm": 115,
+    "seed": 782789,
+    "seconds": 90
+  },
+  "core": {
+    "source": "core",
+    "samples": [
+      1267963,
+      2463334,
+      21168
+    ],
+    "lufs": -16.5,
+    "prompt": "Epic cyberpunk final level video game music with urgent staccato strings, a melodic soaring synth lead and driving saw bass, pulsing arpeggios and powerful electronic rock drums, exhilarating and heroic retro futuristic arcade chase, clean wide production.",
+    "bpm": 138,
+    "seed": 128149,
+    "seconds": 90
+  },
+  "ending": {
+    "source": "ending",
+    "samples": [
+      331720,
+      3561594,
+      21168
+    ],
+    "lufs": -16.5,
+    "prompt": "Warm uplifting instrumental end credits theme for a Japanese fantasy adventure game, intimate lyrical piano melody, sparkling celesta, sweeping orchestral strings with gentle analog synth pulse and light drums, bittersweet reunion and hopeful relief, polished spacious recording.",
+    "bpm": 90,
+    "seed": 128130,
+    "seconds": 90
+  },
+  "rails": {
+    "source": "rails",
+    "samples": [
+      1058488,
+      2149880,
+      21168
+    ],
+    "lufs": -16.5,
+    "prompt": "Fast Japanese steampunk action game music, jazzy brass stabs and dancing electric piano riff over sparkling synth arpeggios, slap bass and swinging breakbeat drums with metallic percussion, runaway train excitement and fun, clear high fidelity production.",
+    "bpm": 128,
+    "seed": 128092,
+    "seconds": 90
+  },
+  "clockwork": {
+    "source": "a2",
+    "samples": [
+      1223863,
+      2116794,
+      21168
+    ],
+    "lufs": -17.8,
+    "prompt": "Bright infectious Japanese 16-bit puzzle platformer jazz fusion theme, playful marimba and sparkly chiptune lead trading a singable tune, expressive electric bass line dancing around funky piano chords, punchy acoustic drums, optimistic upbeat video game music, balanced crisp stereo.",
+    "bpm": 121,
+    "seed": 782643,
+    "seconds": 90
+  },
+  "skylight": {
+    "source": "skylight",
+    "samples": [
+      56536,
+      3528294,
+      21168
+    ],
+    "lufs": -16.5,
+    "prompt": "Dreamy melodic liquid drum and bass with airy music box plucks, gliding crystalline synth lead, spacious lush chords and warm pulsing sub bass, soft rolling sampled breaks, a sky journey through a futuristic city, uplifting Japanese game soundtrack.",
+    "bpm": 120,
+    "seed": 128111,
+    "seconds": 90
+  },
+  "relay": {
+    "source": "relay",
+    "samples": [
+      1527271,
+      2048512,
+      21168
+    ],
+    "lufs": -16.5,
+    "prompt": "Melodic Japanese electro funk platformer soundtrack, sparkling FM keys and playful chiptune synth trading a catchy call-and-response theme, groovy slap bass, punchy syncopated drums, glistening arpeggios and dreamy pads, uplifting bittersweet adventure above a city in the clouds.",
+    "bpm": 124,
+    "seed": 152139,
+    "seconds": 90
+  },
+  "atlas_repair": {
+    "source": "atlas_repair",
+    "samples": [
+      853864,
+      2749149,
+      21168
+    ],
+    "lufs": -16.5,
+    "prompt": "Dramatic Japanese arcade boss battle music, ferocious distorted synth bass, urgent orchestral string ostinatos, triumphant soaring electric guitar melody answered by retro square wave leads, driving breakbeat drums and dramatic brass, a heroic rescue mission inside a rogue cyberpunk supercomputer, clean wide studio mix.",
+    "bpm": 154,
+    "seed": 152138,
+    "seconds": 90
+  }
+}
